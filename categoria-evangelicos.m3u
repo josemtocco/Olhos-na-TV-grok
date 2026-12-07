@@ -1,4 +1,6 @@
 #EXTM3U size="medium"
+#EXTINF:-1 tvg-id="b2711b6344e4c00b" tvg-name="ADB TV" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinFzXEU92PmJCkXOwMJJiHLNviPTSF5Rj3P7Up0_EfdhkY1Do9009ixElIlN_OWDyt6E5jHtSGiExWdBGFRzh_10FAGgIxD99aMfhRmn3ojCIEsJe_M6uSeKawkyk2JVAvOn-ST9YF7nHTmTPbHOMoTSxnGt_SW7s0IBApxGBjYhC9ndUZ6QxULKXT/w200-h100/ADB%20TV.jpg",ADB TV
+https://live.wayone.cloud/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="d1c79a7396c84ce1" tvg-name="AUGE TV GOSPEL" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSyYujmrB0ccwfakmMksyn1znxZXDK427yU9YYXgxE08HdCTDWu3nA6OQohyphenhyphenaWlzjEgVEtU3uW51sZMpzUwez_aAtjODBO9OWnIer86K-g-J4jTSbwHEOpg6Z5bK_CjIr9RGXxyCkLbIUsRnCl8BCCU35x3AeqjA7aKWgse7zjUzDRYpqCrI15RZhxS60/w200-h100/AUGE%20TV.webp",AUGE TV GOSPEL
 https://video01.logicahost.com.br/augegospel/augegospel/playlist.m3u8
 #EXTINF:-1 tvg-id="c54607c085ee7c89" tvg-name="BOAS NOVAS" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCENkl2hzky2sDUMynP1hCBYlbcjGGZl6h3PhdiiztQ7RX6bkdVmkzxWaAN_d-yVNIyhUvyT_2eMzTEYVVYpHVZyt98hLX-xh8XY1jRzK1cCPwnFTwvp26gk70jm-fPWf0qfd-4yT05A3blSZwT4xOLM-iSoqBkJ5mvsNGK4nyn4nqmiNdK0S1A-CN/w200-h100/BOAS%20NOVAS.jpg",BOAS NOVAS
@@ -105,9 +107,9 @@ https://5a57bda70564a.streamlock.net/tvsepiol/tvsepiol.sdp/playlist.m3u8
 https://stmv6.voxtvhd.com.br/22240/22240/playlist.m3u8
 #EXTINF:-1 tvg-id="c5a06024ec912b54" tvg-name="TV TEMPLO" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRJu94qOhbRYJ7MfpY7qMJy7I0Uye7dNO8nj3-BEQzLXej0aNCJRdEeZJfsU_X5skpXF-ExILsmlUBCft3gTHbpiz_4BNP4qev4RBnZZJ54xbcV4YVcIZ5_Y6GmO5FBln0qCBCdhy5kObzpFVbm70MMWR74V6GSnxyop1e0Ffgq3Dg5QcwUlmq6hd4vUQ/w200-h100/TV%20TEMPLO.jpg",TV TEMPLO
 https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="bdea9ca6977c301d" tvg-name="TV TEMPO DE VITÓRIA" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi_vv3prFCiRdti3kQlGCfVimtC0AFlHma4sAGIUpLAjhRQxq4sJbSa67mtFSoleWdmkkfbXGdl5UU1UkSo_yzgJ--j9fGSY2S-hzX7lMDPNHRc6HVSQ6Vp4lQxuWD_tewwLW1rMKY_3Mu0o5r6-I4ENhrLVq60srPZxSTiagEEUz49mFCycta0lHB/w200-h100/TV%20TEMPO%20DE%20VIT%C3%93RIA.jpg",TV TEMPO DE VITÓRIA
-https://5cf4a2c2512a2.streamlock.net/tempodevitoria/tempodevitoria/playlist.m3u8
 #EXTINF:-1 tvg-id="eb73e1c5e1093c59" tvg-name="TV TERCEIRO ANJO" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuwmugpuSYowDEYLv7UWtOYI3ugf7VaV9JHUcVdqBskMwiEeGqBehoKwBFHDj06O79kCu9xWNnuzwD_XjXzMZffKRj2WFEYmA7As8ysrgdd85aapavWeeRkvlZM6l8MnP47bOytD7kE0awHkkBz7n3djJ-czQDYRpSaWUe7SG8cNMUGrrGoD7Mi5rJ/w200-h100/TV%20TERCEIRO%20ANJO.jpg",TV TERCEIRO ANJO
 https://streamer.terceiroanjo.com/salive/GMI3anjom/playlist.m3u8
 #EXTINF:-1 tvg-id="c76055b1e474a92f" tvg-name="TV UNIVERSAL" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTxhJhvDNdCx2pQqUUHx1QJdW1wakcru8f9IgvbKAPd1pcRuSwF1875xmozNGOx9E-Rkc344R0WILw-Swjs2LJ4Nzm8LZCWRGMI-Qhcy8u7wK1R1jKlroa7BlKA3QKLvunKLE66mkXdH0-T0YBe7HlnpVUH0fCJ1ynDNpf63a_ro6OdoPgBRwsE4mmHIs/s200/TV%20UNIVERSAL.webp",TV UNIVERSAL
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ff0a2de94803f74f" tvg-name="WAY TV" group-title="Evangélicos" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5cg-HkNcdnLs92r5NlV97YmzhWVEQuuZSPs_gd4tgKV_H8wrZoGacjJScLQanKLu3TLwHxAEe3XH9Re9-7WyVdOPNpxhGkluQd6v3vOJM9PA1fybg4NsekXyg0IxZPka4i3hKT6zsYKSplipk-18Tt4miTyO2OrPFcL_GofhOO8AX0ThHNtcXZlGV/w200-h100/WAY%20TV.jpg",WAY TV
+https://live.wayone.cloud/waytv/waytv1/playlist.m3u8
